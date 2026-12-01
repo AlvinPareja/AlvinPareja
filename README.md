@@ -36,8 +36,8 @@ New Era University
 
 ## 📫 Connect With Me
 
-- **Facebook:** [My Facebook Profile](https://www.facebook.com/share/1D3KRHBcpV/)
-- **Email:** [juandelacruz@gmail.com](mailto:alvinpareja67@gmail.com)
+- **Facebook:** [Alvin Pareja](https://www.facebook.com/share/1D3KRHBcpV/)
+- **Email:** [alvinpareja67@gmail.com](mailto:alvinpareja67@gmail.com)
 
 ---
 
